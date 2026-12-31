@@ -1,7 +1,7 @@
 # 发布、使用与维护指南
 
 > 写给站长的长期说明书。  
-> 当前状态：本地样品 v1.0 已完成，**尚未上线**。站点是纯静态网站，没有数据库、没有后台、没有第三方运行依赖；这正是它容易长期维护、以后也容易升级的原因。
+> 当前状态（2026-12-31）：样品 v1.0 已上线到 GitHub Pages：<https://myelsa-2023.github.io/Christiiina_website_v1.0/>。站点是纯静态网站，没有数据库、没有后台、没有第三方运行依赖；这正是它容易长期维护、以后也容易升级的原因。
 
 先记住三句话：
 
@@ -60,7 +60,7 @@ my-site/                         my-site/dist/             托管平台
 
 建议第一次真正上线前逐项打勾：
 
-- [ ] **`base_url` 改成真实网址**：打开 `content/site.json`，把 `"base_url": "https://your-domain.example"` 改成最终地址，结尾不要加 `/`。
+- [ ] **确认 `base_url`**：`content/site.json` 目前已设置为 `https://myelsa-2023.github.io/Christiiina_website_v1.0`（GitHub Pages 实际地址）；以后绑定自定义域名时再改成最终地址，结尾不要加 `/`。
 - [ ] **作者信息**：`author` 目前还是占位内容，换成你的昵称或署名；`tagline`、`hero_*`、`now_*`、`footer_*` 等也检查一遍。
 - [ ] **替换示例内容**：文章、说说、鉴赏、影像、关于页；鉴赏的示例封面仍是通用插画，不是真实作品海报。
 - [ ] **关闭样品提示条**：所有示例替换完成后，把 `content/site.json` 的 `demo_notice` 改成空字符串 `""`。
@@ -143,6 +143,8 @@ my-site/                         my-site/dist/             托管平台
 
 ### 第一次设置
 
+> 本站已经按这条路线完成上线（2026-12-31）：GitHub 仓库 `MyElsa-2023/Christiiina_website_v1.0` 已公开，`main` 分支已包含自动部署工作流，GitHub Pages 的 Source 已设为 **GitHub Actions**。下面步骤保留作为记录和以后重新配置时的参考；现在日常只需要使用 GitHub Desktop 的 **Commit → Push**。
+
 1. 注册 GitHub 账号，开启两步验证。
 2. 安装并登录 GitHub Desktop。
 3. 打开 GitHub Desktop → **File → Add local repository** → 选择 `my-site` 文件夹。若提示它不是仓库，选择 **create a repository**，创建一个本地仓库，第一次提交可以写 `v1.0 初始版本`。
@@ -159,6 +161,8 @@ my-site/                         my-site/dist/             托管平台
 > 以后改工作流时注意：`python site.py build` 的输出目录必须是 `dist`。
 
 ### 以后每次更新
+
+**当前已启用自动部署**：在 GitHub Desktop 打开的项目是 `my-site` 根目录。改完内容、本地预览、运行 `build.cmd` 后，在 GitHub Desktop 填写 Summary，点 **Commit to main**，再点 **Push origin**；等 GitHub Actions 运行变绿，公开网址会自动更新。
 
 ```text
 改 content/ → 本地 preview.cmd 验收 → GitHub Desktop 填写提交说明 → Commit → Push

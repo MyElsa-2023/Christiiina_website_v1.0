@@ -1,14 +1,25 @@
 # 交接说明 · 2026-12-30
 
-> 给明天的自己，或另一台电脑上的 AI 助手：先读这份，再读 [使用说明](README.md)。准备发布或长期维护时看 [发布、使用与维护指南](GUIDE.md)。用户明确要求：**先不要自行上线**。
+> 给明天的自己，或另一台电脑上的 AI 助手：先读这份，再读 [使用说明](README.md)。准备发布或长期维护时看 [发布、使用与维护指南](GUIDE.md)。用户已于 2026-12-31 要求并授权上线；目前使用 GitHub Pages 免费地址，尚未绑定自定义域名。
 
 ## 一句话背景
 
 用户想要一个类似 [blog.seekdoor.me](https://blog.seekdoor.me/) 的个人网站：既是公开记录文章和图片的网络空间，也是自己会反复回看的“个人财富宝库”，并希望展示给更多人。用户要求**先简单、快速做出试验样品，关键部分询问意见，一点一点来**。
 
-2026-12-29 晚第一版样品已交付。2026-12-30 用户提出并完成了第一轮内容结构调整：站点改名，并新增「说说」「关于世界的另一种可能」两个栏目。仍处于本地样品阶段，未部署公网。
+2026-12-29 晚第一版样品已交付。2026-12-30 用户提出并完成了第一轮内容结构调整：站点改名，并新增「说说」「关于世界的另一种可能」两个栏目。2026-12-31 已通过 GitHub Pages 正式上线到免费地址。
 
 用户已表示满意，想先在本地使用一段时间感受节奏，并保留以后升级更新的可能性。2026-12-30 晚补充了 `GUIDE.md`（发布、使用与维护指南）和一份**尚未启用**的 GitHub Pages 自动部署配置 `.github/workflows/deploy-pages.yml`；没有上传任何内容，没有创建或登录任何账号，没有上线。
+
+## 2026-12-31 已上线（重要）
+
+- **公开网址**：<https://myelsa-2023.github.io/Christiiina_website_v1.0/>
+- **GitHub 仓库**：<https://github.com/MyElsa-2023/Christiiina_website_v1.0>（公开仓库，`main` 分支）
+- **实际项目根目录**：`D:\DeepSeekWorkspace_list\DeepSeekWorkspace1_26.12.29\my-site`（`.git` 已整理到 `my-site` 根目录；之前误建的嵌套副本 `my-site\Christiiina_website_v1.0` 已核对一致后删除，不要再找它）。
+- **发布方式**：GitHub Actions。仓库已推送 `.github/workflows/deploy-pages.yml`；GitHub 仓库 Settings → Pages → Build and deployment → Source 已设为 **GitHub Actions**。工作流会在推送到 `main` 时自动执行 `python site.py build` 并把 `dist/` 发布到 Pages。
+- **历史记录**：`022e162 Initial commit`（GitHub Desktop 建仓库时只含 `.gitattributes`）→ `085bdeb 发布网站 v1.0：初始公开版本`（55 个网站文件）→ `646dee3 设置正式公开地址并重新生成站点`（`base_url` 与重新生成的 `dist/`）。第一次 Actions 运行失败是因为 Pages 尚未启用；启用 Pages 后第二次运行（run 52895563833）build 与 deploy 全部成功。
+- **已做的公网验证（2026-12-31）**：首页、文章、说说、影像、鉴赏列表、两篇鉴赏详情、关于页、`feed.xml`、`sitemap.xml`、`robots.txt`、CSS/JS 与图片均返回 HTTP 200；线上 canonical、og:url 已指向真实 GitHub Pages 地址。
+- **日常更新方式**：只编辑 `my-site/content/`（或 `assets/`、`site.py`）→ 本地运行 `preview.cmd` 检查 → 运行 `build.cmd` 重新生成 `dist/` → 在 GitHub Desktop（当前打开的就是 `my-site` 仓库）填写 Summary → Commit to main → Push origin → 等待 GitHub Actions 自动部署。不要直接改线上或 `dist/` 作为原稿。
+- **尚未完成 / 仍可继续**：`content/site.json` 的 `author` 仍是占位署名；`demo_notice` 仍开启（顶部样品提示条还在）；所有示例内容仍是示例；尚未绑定自定义域名，也尚未设置自定义 404 页。若绑定域名，需同时更新 `base_url` 并重新构建、提交、推送。
 
 ## 本轮（2026-12-30）已完成
 
@@ -81,7 +92,7 @@ DeepSeekWorkspace1_26.12.29/
 
 ## 占位符与未完成事项
 
-- `content/site.json` 的 `base_url` 仍是占位域名 `https://your-domain.example`。上线前必须改为真实域名，否则 RSS、sitemap、canonical 和分享链接都指向占位地址。
+- `content/site.json` 的 `base_url` 已设置为实际使用的 GitHub Pages 地址 `https://myelsa-2023.github.io/Christiiina_website_v1.0`；以后绑定自定义域名时需改为新域名并重新生成、提交、推送，否则 RSS、sitemap、canonical 和分享链接仍会指向旧地址。
 - `content/site.json` 的 `demo_notice` 仍开启，顶部样品提示条存在；替换完示例内容后改成空字符串 `""`。
 - `author` 仍是占位署名「一位正在整理生活的人」；站名已定，但作者名/昵称、简介、头像等尚未提供。
 - 文章、说说、鉴赏（含作品评论正文）、影像、关于页都是示例内容；鉴赏用的封面仍是现有 SVG 插画，不是真实作品海报（注意版权，替换真实内容时建议用自己拍摄/制作的图片或合法引用）。
@@ -119,4 +130,5 @@ DeepSeekWorkspace1_26.12.29/
 
 - 会话工作区路径：`D:\DeepSeekWorkspace_list\DeepSeekWorkspace1_26.12.29`；原电脑路径为 `C:\Users\20373\DeepSeekWorkspace1`。
 - 本机保留了 DeepSeek Harness 自带 Python，`preview.cmd` / `build.cmd` 会优先使用它。
-- 预览为本地静态服务器，不会上传任何内容；`base_url` 仍是占位地址，站点未上线。
+- 本地预览仍只是本机静态服务器；真正上线由 GitHub Actions 在推送 `main` 后构建并发布到 GitHub Pages。
+- GitHub Desktop 已登录账号 `MyElsa-2023`，当前仓库为 `my-site`。SSH/账号等敏感信息不要写入项目文件。
