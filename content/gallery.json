@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "afternoon-window",
+      "title": "午后三点的窗",
+      "image": "images/light-01.svg",
+      "category": "光影",
+      "date": "2026-12-20",
+      "caption": "光慢慢移过墙面，像给下午盖了一枚安静的印章。",
+      "alt": "暖橙色的拱形窗与午后阳光"
+    },
+    {
+      "id": "before-low-tide",
+      "title": "退潮之前",
+      "image": "images/blue-02.svg",
+      "category": "远行",
+      "date": "2026-12-14",
+      "caption": "海面把天色收进去，沙滩暂时还没有脚印。",
+      "alt": "蓝绿色海面、浅色沙滩与远处的太阳"
+    },
+    {
+      "id": "mountain-mist",
+      "title": "山雾慢下来",
+      "image": "images/green-03.svg",
+      "category": "远行",
+      "date": "2026-12-06",
+      "caption": "雾把山的轮廓一层层藏起来，只剩下深浅不同的绿。",
+      "alt": "薄雾中层叠的青绿色山峦"
+    },
+    {
+      "id": "desk-corner",
+      "title": "桌面一角",
+      "image": "images/desk-04.svg",
+      "category": "日常",
+      "date": "2026-11-28",
+      "caption": "摊开的笔记本、半杯咖啡，和一个还没有写完的下午。",
+      "alt": "暖棕色桌面上的笔记本、咖啡杯与橙色铅笔"
+    },
+    {
+      "id": "one-light-at-night",
+      "title": "夜色里的一盏灯",
+      "image": "images/night-05.svg",
+      "category": "光影",
+      "date": "2026-11-19",
+      "caption": "城市暗下去以后，总有一扇窗还在替人醒着。",
+      "alt": "深蓝夜色中的建筑与一扇亮着暖光的窗"
+    },
+    {
+      "id": "glass-after-rain",
+      "title": "雨后的玻璃",
+      "image": "images/window-06.svg",
+      "category": "日常",
+      "date": "2026-11-10",
+      "caption": "雨停了一会儿，水珠还舍不得从窗上离开。",
+      "alt": "挂着水珠的窗玻璃与窗外失焦的暖色光斑"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>某一般路过的灵质空间</title>
+    <link>https://your-domain.example/</link>
+    <description>某一般路过的灵质空间是一个人的公开网络空间：写下认真想过的事，收藏喜欢的影像，随手记下几句说说，也把看过的动漫与影视留在另一本鉴赏里。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+    <atom:link href="https://your-domain.example/feed.xml" rel="self" type="application/rss+xml"/>
+      <item>
+        <title>《葬送的芙莉莲》：原来告别，也是一门要慢慢学的课</title>
+        <link>https://your-domain.example/world/frieren-goodbye.html</link>
+        <guid isPermaLink="true">https://your-domain.example/world/frieren-goodbye.html</guid>
+        <pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+        <description>一部关于长寿种如何重新理解「短暂」的作品：明明只是几分钟、几年、几十年，落在不同的人身上，重量却完全不一样。</description>
+        <category>动画</category><category>奇幻</category><category>时间</category>
+      </item>
+      <item>
+        <title>为什么要有一块自己的网站</title>
+        <link>https://your-domain.example/posts/why-my-own-space.html</link>
+        <guid isPermaLink="true">https://your-domain.example/posts/why-my-own-space.html</guid>
+        <pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+        <description>社交平台像一条不断向前的河，而我想有一口自己的井：写下的话有地方放，过些日子还能回来打捞。</description>
+        <category>网站</category><category>记录</category><category>长期主义</category>
+      </item>
+      <item>
+        <title>《完美的日子》：把普通的一天，过成值得记住的一天</title>
+        <link>https://your-domain.example/world/perfect-days.html</link>
+        <guid isPermaLink="true">https://your-domain.example/world/perfect-days.html</guid>
+        <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+        <description>没有反转，没有奇遇，只有起床、上班、吃饭、拍照和睡觉。可正是这些重复的日常，被电影拍出了一种安静的光。</description>
+        <category>电影</category><category>日常</category><category>生活</category>
+      </item>
+      <item>
+        <title>把照片放回时间里</title>
+        <link>https://your-domain.example/posts/photos-over-time.html</link>
+        <guid isPermaLink="true">https://your-domain.example/posts/photos-over-time.html</guid>
+        <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+        <description>照片不只是「拍得好看」的瞬间，它更像一枚时间的书签。写下一两句当时的上下文，记忆才不会轻易散掉。</description>
+        <category>摄影</category><category>观看</category><category>日常</category>
+      </item>
+      <item>
+        <title>让写过的东西，成为一座可以检索的宝库</title>
+        <link>https://your-domain.example/posts/searchable-treasure.html</link>
+        <guid isPermaLink="true">https://your-domain.example/posts/searchable-treasure.html</guid>
+        <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+        <description>真正的「财富」不是存了多少，而是需要的时候找得到、用得上。一个自己的网站，可以先从时间和标签开始整理。</description>
+        <category>归档</category><category>数字资产</category><category>检索</category>
+      </item>
+  </channel>
+</rss>

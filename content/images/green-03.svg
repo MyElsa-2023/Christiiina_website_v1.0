@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">山雾慢下来</title>
+  <desc id="desc">清晨薄雾中层叠的青绿色山峦，近处有松树剪影和淡淡的太阳。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6ece6"/>
+      <stop offset="0.52" stop-color="#d3dfd8"/>
+      <stop offset="1" stop-color="#b9cbbf"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#819a8b"/>
+      <stop offset="1" stop-color="#58786d"/>
+    </linearGradient>
+    <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#507166"/>
+      <stop offset="1" stop-color="#2a463f"/>
+    </linearGradient>
+    <linearGradient id="fore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#253f39"/>
+      <stop offset="1" stop-color="#132724"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff0c9" stop-opacity="0.82"/>
+      <stop offset="0.45" stop-color="#fff0c9" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#fff0c9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="75%">
+      <stop offset="0.58" stop-color="#0e2420" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0e2420" stop-opacity="0.3"/>
+    </radialGradient>
+    <filter id="mist" x="-30%" y="-200%" width="160%" height="500%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" seed="21" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+  <circle cx="768" cy="328" r="260" fill="url(#sunGlow)"/>
+  <circle cx="768" cy="328" r="104" fill="#f8e9c8" opacity="0.8"/>
+  <g fill="none" stroke="#80938b" stroke-width="3" stroke-linecap="round" opacity="0.6">
+    <path d="M852 410q12-9 23 0M881 425q11-8 21 0M808 430q9-7 18 0"/>
+  </g>
+
+  <path d="M0 742C138 648 264 534 430 606C574 669 666 594 812 608C956 622 1060 716 1200 682V1500H0Z" fill="#adbcad" opacity="0.72"/>
+  <path d="M0 770C166 706 310 656 470 688C620 718 720 650 870 676C1024 704 1112 758 1200 744V1500H0Z" fill="#96a99b" opacity="0.48"/>
+  <g fill="#f7fbf6" filter="url(#mist)">
+    <ellipse cx="304" cy="752" rx="420" ry="48" opacity="0.62"/>
+    <ellipse cx="884" cy="706" rx="380" ry="42" opacity="0.5"/>
+  </g>
+
+  <path d="M0 892C160 782 312 718 468 792C620 866 736 756 896 808C1036 854 1120 918 1200 884V1500H0Z" fill="url(#mid)"/>
+  <g fill="#eef5f0" filter="url(#mist)">
+    <ellipse cx="500" cy="912" rx="520" ry="40" opacity="0.54"/>
+    <ellipse cx="1010" cy="878" rx="300" ry="34" opacity="0.4"/>
+  </g>
+
+  <path d="M0 1084C182 970 322 944 494 1024C660 1102 806 958 964 1004C1082 1040 1146 1102 1200 1064V1500H0Z" fill="url(#near)"/>
+  <g fill="#e4efe9" filter="url(#mist)">
+    <ellipse cx="346" cy="1112" rx="440" ry="37" opacity="0.34"/>
+    <ellipse cx="896" cy="1092" rx="360" ry="28" opacity="0.3"/>
+  </g>
+
+  <path d="M0 1284C220 1202 388 1236 566 1312C748 1388 940 1250 1200 1204V1500H0Z" fill="url(#fore)"/>
+  <path d="M0 1284C220 1202 388 1236 566 1312C748 1388 940 1250 1200 1204" fill="none" stroke="#698579" stroke-width="3" opacity="0.32"/>
+
+  <g fill="#1c3430">
+    <path d="M163 856L119 1004H143L92 1134H122L70 1286H142V1452H181V1286H253L201 1134H231L180 1004H205Z"/>
+    <path d="M292 1030L254 1148H274L238 1248H264L226 1364H282V1452H312V1364H368L332 1248H358L322 1148H342Z" opacity="0.92"/>
+    <path d="M1052 934L1013 1068H1036L991 1184H1019L974 1322H1038V1452H1071V1322H1136L1091 1184H1119L1075 1068H1097Z" opacity="0.95"/>
+    <path d="M1124 1108L1098 1190H1112L1088 1262H1106L1080 1352H1122V1452H1142V1352H1184L1158 1262H1176L1152 1190H1166Z" opacity="0.82"/>
+  </g>
+  <g fill="none" stroke="#6c8a7e" stroke-width="2.5" stroke-linecap="round" opacity="0.3">
+    <path d="M112 1162C150 1180 188 1180 223 1160M90 1274C132 1294 178 1294 215 1274"/>
+    <path d="M1004 1212C1036 1228 1068 1228 1098 1210M984 1312C1020 1332 1058 1332 1098 1310"/>
+  </g>
+
+  <rect width="1200" height="1500" fill="url(#vignette)"/>
+  <rect width="1200" height="1500" filter="url(#grain)" opacity="0.1" style="mix-blend-mode:soft-light"/>
+</svg>
